@@ -9,9 +9,22 @@
 ########################################
 #
 #    ReagentBank.Enable
-#        Description: Enable the reagent bank
-#        Default:     0 - Disabled
-#                     1 - Enabled
+#        Description: Enable the reagent bank. While it's off the Reagent
+#                     Bankers only say so; what's stored is kept.
+#        Default:     1 - Enabled
+#                     0 - Disabled
 #
 
 ReagentBank.Enable = 1
+
+#
+#    ReagentBank.AtBankers
+#        Description: Let players with the Retail Tweaks addon use their
+#                     reagent bank at normal bankers too, as a second tab of
+#                     the bank window. Without the addon it's only at the
+#                     Reagent Bankers.
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+ReagentBank.AtBankers = 1
